@@ -1,0 +1,107 @@
+:root {
+  font: 15px/1.55 system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #17263a; background: #f4f6fa;
+  --line: #e1e6ee; --mute: #63738a; --accent: #4450c7; --tone: #63738a;
+}
+* { box-sizing: border-box; min-width: 0 }
+body, h1, h2 { margin: 0 }
+body { overflow-wrap: anywhere }
+button, select, textarea { font: inherit; color: inherit; background: white; border: 1px solid #d6dce6; border-radius: 9px; padding: 9px 14px }
+button, select, summary { cursor: pointer; font-size: 14px; font-weight: 550 }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; transition: background .16s, border-color .16s }
+button:disabled { cursor: wait; opacity: .62 }
+button:enabled:hover { border-color: #abb2db; background: #f0f2ff }
+:focus-visible { outline: 3px solid #8394ff; outline-offset: 2px }
+svg { width: 18px; height: 18px; flex: none; vertical-align: middle }
+.wrap { width: min(1200px, 93%); margin-inline: auto }
+.row, .brand, .tools, .switcher, h2, nav { display: flex; align-items: center; gap: 10px }
+.row { justify-content: space-between }
+header { background: #141e34; color: white; padding: 17px 0 }
+.brand { font-size: 20px; font-weight: 720; letter-spacing: -.5px }
+.brand svg { width: 33px; height: 33px; color: #b0b8ff }
+.brand span { font-size: 14px; letter-spacing: 2px; font-weight: 500 }
+small { color: var(--mute); font-size: 13px }
+header small { color: #c3cbe2 }
+.roles { display: flex; padding: 4px; background: #25314b; border-radius: 11px }
+.roles button { border: 0; background: transparent; padding: 6px 15px; font-size: 13px }
+.roles button[aria-pressed=true], .roles button:enabled:hover { color: #17263a; background: white; border-radius: 7px }
+.hero { margin: 36px auto 24px }
+.hero small { font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--accent) }
+h1 { font-size: 30px; letter-spacing: -.6px }
+.primary { background: var(--accent); color: white; border-color: var(--accent) }
+.primary:enabled:hover { background: #3540b2 }
+.danger { color: #ae3841 }
+[role=alert], [role=status] { background: #fff0f1; color: #9b2c38; padding: 12px 16px; margin-bottom: 15px; border-radius: 9px }
+[role=status] { color: #096b50; background: #dcf7ef }
+.stages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px }
+.panel, .stages button { border: 1px solid var(--line); box-shadow: 0 3px 8px #14244904; border-radius: 16px; background: white }
+.stages button { display: grid; grid-template-columns: 1fr auto; padding: 18px 21px 14px; text-align: left }
+.stages button[aria-pressed=true] { border-color: var(--tone); box-shadow: inset 0 0 0 1px var(--tone) }
+.stages span { grid-column: span 2; display: flex; align-items: center; gap: 9px }
+.stages small { margin-left: auto; font: 12px monospace }
+.stages strong { font: 650 33px/1.3 system-ui }
+.stages svg { color: #8090a6 }
+.WAITING_REVIEW { --tone: #93600b }
+.WAITING_APPROVAL { --tone: #6743b6 }
+.APPROVED { --tone: #275db9 }
+.PUBLISHED { --tone: #04745d }
+.REJECTED { --tone: #b43847 }
+i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--tone) }
+.stages i { box-shadow: 0 0 0 4px color-mix(in srgb,var(--tone) 12%,transparent) }
+.layout { display: grid; grid-template-columns: 1fr 340px; align-items: start; gap: 22px; margin-bottom: 50px }
+nav, h2 { border-bottom: 1px solid var(--line); padding-inline: 22px; height: 62px; font-size: 16px }
+nav { gap: 25px }
+nav button { height: 100%; border-radius: 0; border: 0; border-bottom: 3px solid transparent; padding: 3px 0 0; color: var(--mute) }
+nav button[aria-pressed=true] { border-color: var(--accent); color: var(--accent) }
+.filters { padding: 13px 22px; background: #fafbfe }
+select { font-size: 13px; padding: 7px }
+article { padding: 19px 22px; border-bottom: 1px solid var(--line) }
+article:last-child { border-bottom: none }
+b { font: 600 14px/1.5 ui-monospace, monospace }
+article > small { display: block; margin-top: 6px }
+small svg { width: 14px }
+.badge { flex: none; color: var(--tone); background: color-mix(in srgb, var(--tone) 9%, white); font-size: 12px; padding: 4px 10px; border-radius: 20px }
+.badge i { margin-right: 6px }
+details { margin-top: 14px }
+summary { color: var(--accent); font-size: 13px }
+details small { display: block; margin-top: 12px }
+pre, textarea { background: #f4f6fb; padding: 14px; border-radius: 9px; white-space: pre-wrap; font: 14px/1.65 ui-monospace, monospace; margin: 6px 0 0 }
+article .tools { margin-top: 15px; justify-content: flex-end; flex-wrap: wrap }
+.empty { padding: 54px 16px; display: grid; gap: 10px; justify-items: center; text-align: center; color: var(--mute) }
+.empty svg { width: 36px; height: 36px; color: #92a1bf }
+.guide { margin-top: 18px; padding: 20px 22px; border-radius: 16px; background: linear-gradient(115deg, #e1e7ff, #e6edf9); color: #394b72; font-size: 14px }
+.guide h2, dialog h2 { padding: 0; height: auto; border: 0 }
+.guide p { margin: 10px 0 0; line-height: 1.85 }
+dialog { width: min(480px,94%); padding: 24px; color: inherit; border-radius: 16px; border: 0 }
+dialog::backdrop { background: #10193287 }
+label { display: block; margin-top: 16px }
+textarea { width: 100%; resize: vertical; margin-bottom: 16px; font-size: 16px }
+@media (prefers-reduced-motion:no-preference) {
+  .spin { animation: spin 1s linear infinite }
+  @keyframes spin { to { transform: rotate(1turn) } }
+}
+@media (max-width: 940px) {
+  .layout { grid-template-columns: 1fr }
+  .switcher { flex-direction: column-reverse; gap: 4px }
+  .stages { gap: 10px }
+}
+@media (max-width: 680px) {
+  header .row, .hero { flex-direction: column; align-items: stretch; gap: 14px }
+  .switcher { align-items: flex-start }
+  .roles { width: 100% }
+  .roles button { flex: 1; padding: 9px 3px }
+  .hero { margin: 20px auto 16px }
+  h1 { font-size: 26px }
+  .tools { gap: 6px; flex-wrap: wrap }
+  .tools button { flex: auto; font-size: 13px; padding: 11px 6px; gap: 4px }
+  .tools svg { width: 15px }
+  .stages { grid-template-columns: repeat(2,1fr); margin-bottom: 16px }
+  .stages button { padding: 13px 15px; gap: 4px }
+  .stages strong { font-size: 25px }
+  nav { gap: 0; justify-content: space-around; padding: 0 6px; height: 54px }
+  nav button { gap: 4px; font-size: 13px }
+  nav svg { width: 15px }
+  .filters, article, h2 { padding-inline: 15px }
+  summary { padding-block: 8px }
+  details { margin-top: 4px }
+}

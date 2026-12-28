@@ -1,0 +1,370 @@
+{
+  "title": "从零搭建企业级 AI Agent 平台：架构演进与工程实践",
+  "author": "零号线程 · Thread Zero",
+  "language": "zh-CN",
+  "article_count": 36,
+  "volumes": [
+    {
+      "number": 1,
+      "title": "第一卷｜从零搭建第一台 AI Agent",
+      "articles": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "第二卷｜从一个人使用到多人共享",
+      "articles": [
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "第三卷｜让 Agent 真正具备业务执行能力",
+      "articles": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "第四卷｜从一台 Agent 到多台 Agent",
+      "articles": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "第五卷｜权限控制、审批与多 Agent 协作",
+      "articles": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "第六卷｜从能用到稳定运行，再到规模化部署",
+      "articles": [
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": "01",
+      "title": "从零搭建一台属于自己的 AI Agent，究竟需要哪些组件？",
+      "path": "articles/01.md",
+      "volume": 1,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 3382
+    },
+    {
+      "number": "02",
+      "title": "为什么选择开源 Agent 框架，而不是直接调用大模型 API？",
+      "path": "articles/02.md",
+      "volume": 1,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2855
+    },
+    {
+      "number": "03",
+      "title": "深入 DeepSeek Harness：一个 Agent 框架是如何运行起来的？",
+      "path": "articles/03.md",
+      "volume": 1,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2654
+    },
+    {
+      "number": "04",
+      "title": "从用户输入到任务完成，拆解 Agent 的完整执行链路",
+      "path": "articles/04.md",
+      "volume": 1,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2231
+    },
+    {
+      "number": "05",
+      "title": "Agent 为什么能够操作文件、执行命令和调用外部工具？",
+      "path": "articles/05.md",
+      "volume": 1,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2497
+    },
+    {
+      "number": "06",
+      "title": "一个 Agent 如何保存会话、管理上下文和长期记忆？",
+      "path": "articles/06.md",
+      "volume": 1,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2561
+    },
+    {
+      "number": "07",
+      "title": "一台 Agent 如何支持多人同时使用？从单用户架构到多用户架构",
+      "path": "articles/07.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2191
+    },
+    {
+      "number": "08",
+      "title": "如何为每个用户创建独立工作区？Workspace 的设计与实现",
+      "path": "articles/08.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2376
+    },
+    {
+      "number": "09",
+      "title": "仅仅隔离目录就够了吗？深入 Linux 用户、用户组与 ACL",
+      "path": "articles/09.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2353
+    },
+    {
+      "number": "10",
+      "title": "如何保证不同用户之间的会话、附件和上下文相互隔离？",
+      "path": "articles/10.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2297
+    },
+    {
+      "number": "11",
+      "title": "如何构建个人工作区、团队共享区与公共任务区？",
+      "path": "articles/11.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2362
+    },
+    {
+      "number": "12",
+      "title": "用户离职、调岗、授权变更后，Agent 如何完成权限回收？",
+      "path": "articles/12.md",
+      "volume": 2,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2598
+    },
+    {
+      "number": "13",
+      "title": "如何让 Agent 接入 Git、数据库、日志和运维平台？",
+      "path": "articles/13.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2134
+    },
+    {
+      "number": "14",
+      "title": "为什么需要 MCP？从零散工具调用到统一能力接入",
+      "path": "articles/14.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2450
+    },
+    {
+      "number": "15",
+      "title": "同一台 Agent，不同用户如何拥有不同的工具权限？",
+      "path": "articles/15.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2336
+    },
+    {
+      "number": "16",
+      "title": "如何构建统一的 Credentials 凭据管理与授权体系？",
+      "path": "articles/16.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2406
+    },
+    {
+      "number": "17",
+      "title": "如何设计 AGENTS.md、Skills、Memory 和知识库的分层架构？",
+      "path": "articles/17.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2335
+    },
+    {
+      "number": "18",
+      "title": "如何建设 Agent 插件市场与技能发布机制？",
+      "path": "articles/18.md",
+      "volume": 3,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2382
+    },
+    {
+      "number": "19",
+      "title": "为什么需要 Agent 注册中心？从单机实例到统一纳管",
+      "path": "articles/19.md",
+      "volume": 4,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2207
+    },
+    {
+      "number": "20",
+      "title": "一台新 Agent 是如何注册、上线、续租和下线的？",
+      "path": "articles/20.md",
+      "volume": 4,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2370
+    },
+    {
+      "number": "21",
+      "title": "Agent 如何发现其他 Agent？从服务发现到能力发现",
+      "path": "articles/21.md",
+      "volume": 4,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 3370
+    },
+    {
+      "number": "22",
+      "title": "两个不同服务器上的 Agent，究竟是如何通信的？",
+      "path": "articles/22.md",
+      "volume": 4,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 3555
+    },
+    {
+      "number": "23",
+      "title": "一条消息如何准确投递到目标工作区和会话？",
+      "path": "articles/23.md",
+      "volume": 4,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2574
+    },
+    {
+      "number": "24",
+      "title": "Agent 通信如何解决消息丢失、重复消费和执行结果未知？",
+      "path": "articles/24.md",
+      "volume": 4,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2440
+    },
+    {
+      "number": "25",
+      "title": "如何构建 Agent 权限中心？从 RBAC 到 ABAC 与资源级授权",
+      "path": "articles/25.md",
+      "volume": 5,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2518
+    },
+    {
+      "number": "26",
+      "title": "Agent 如何实现人工审批、暂停执行与断点恢复？",
+      "path": "articles/26.md",
+      "volume": 5,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2177
+    },
+    {
+      "number": "27",
+      "title": "如何实现临时高权、授权到期与权限自动回收？",
+      "path": "articles/27.md",
+      "volume": 5,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2178
+    },
+    {
+      "number": "28",
+      "title": "Agent 之间如何分配任务、传递上下文与回收执行结果？",
+      "path": "articles/28.md",
+      "volume": 5,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2407
+    },
+    {
+      "number": "29",
+      "title": "如何构建多角色 Agent 协作与工作流调度系统？",
+      "path": "articles/29.md",
+      "volume": 5,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2354
+    },
+    {
+      "number": "30",
+      "title": "如何保证 Agent 的操作可追踪、可审计、可回滚？",
+      "path": "articles/30.md",
+      "volume": 5,
+      "mermaid_diagrams": 4,
+      "chinese_characters": 2423
+    },
+    {
+      "number": "31",
+      "title": "如何构建统一模型网关？多模型路由、负载均衡与会话亲和性",
+      "path": "articles/31.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2421
+    },
+    {
+      "number": "32",
+      "title": "为什么长对话越来越贵？Token、Prompt Cache 与模型成本治理",
+      "path": "articles/32.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2222
+    },
+    {
+      "number": "33",
+      "title": "多人共用 Agent，如何避免一个任务拖垮整台服务器？",
+      "path": "articles/33.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2168
+    },
+    {
+      "number": "34",
+      "title": "Agent 服务重启后，如何恢复正在执行的任务？",
+      "path": "articles/34.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2226
+    },
+    {
+      "number": "35",
+      "title": "如何实现几十台 Agent 的统一部署、配置下发与灰度升级？",
+      "path": "articles/35.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2153
+    },
+    {
+      "number": "36",
+      "title": "从单机到集群：一套完整的企业级 Agent 平台架构复盘",
+      "path": "articles/36.md",
+      "volume": 6,
+      "mermaid_diagrams": 3,
+      "chinese_characters": 2528
+    }
+  ]
+}
