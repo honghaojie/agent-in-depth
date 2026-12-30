@@ -107,7 +107,7 @@ function selectStage(stage: Status) {
 
 <template>
   <header><div class="wrap row">
-    <div class="brand"><Orbit /> Thread Zero <span>零号线程</span></div>
+    <div class="brand"><Orbit /> Thread Zero <span>hoje</span></div>
     <div class="switcher">
       <small>演示角色 · 非真实认证</small>
       <div class="roles"><button v-for="(name, key) in roles" :key="key" :aria-pressed="actor === key" :disabled="busy" @click="refresh(key)">{{ name }}</button></div>

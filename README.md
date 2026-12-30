@@ -1,4 +1,4 @@
-# Agent In Depth · 零号线程
+# Agent In Depth · hoje
 
 **从零搭建企业级 AI Agent 平台｜Java 21 · Spring Boot · Vue 3**
 
@@ -113,7 +113,7 @@ flowchart LR
 
 ## 文章与配套实验
 
-文章使用笔名 **零号线程 · Thread Zero**。每篇末尾保留资料出处。文中的模拟故障、用量与部署规模都是教学材料。实验按主题提取最小机制，可能使用更小或不同的样本。完整清单见 [manifest.json](manifest.json)。
+文章使用笔名 **hoje**。每篇末尾保留资料出处。文中的模拟故障、用量与部署规模都是教学材料。实验按主题提取最小机制，可能使用更小或不同的样本。完整清单见 [manifest.json](manifest.json)。
 
 ### 第一卷｜从零搭建第一台 AI Agent
 
